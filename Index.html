@@ -1,1 +1,429 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Modern Digital Studio | Creative Designs & Gifts</title>
+
+<meta name="description" content="Modern Digital Studio offers premium poster designs, video editing, customized songs, birthday posters, wedding invitations and personalized photo fridge magnets.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #f5dce8;
+  --lavender: #e9e3fa;
+  --gold: #c6a15b;
+  --dark: #302638;
+  --white: #fffdfd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--dark);
+  background: var(--white);
+}
+
+header {
+  background: rgba(255,255,255,.96);
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 15px #0000000d;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  color: #b87998;
+  font-weight: bold;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--dark);
+  margin-left: 20px;
+  font-size: 13px;
+}
+
+nav a:hover { color: #c17d9c; }
+
+.hero {
+  min-height: 590px;
+  padding: 90px 8%;
+  display: flex;
+  align-items: center;
+  background:
+  linear-gradient(90deg, #fff0f6 0%, #f6edfbcc 48%, #ffffff22 100%),
+  url('https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=1800')
+  center/cover;
+}
+
+.hero-content { max-width: 600px; }
+
+.hero small {
+  color: #ad7792;
+  letter-spacing: 4px;
+  font-weight: 600;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 6vw, 70px);
+  line-height: 1.15;
+  margin: 22px 0;
+}
+
+.hero p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #635567;
+}
+
+.btn {
+  display: inline-block;
+  background: #b77c98;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-top: 25px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #8f5b79;
+  transform: translateY(-3px);
+}
+
+section { padding: 75px 8%; }
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  color: #a96f8d;
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: #827585;
+  font-size: 14px;
+}
+
+.about {
+  background: #fbf7fc;
+  text-align: center;
+}
+
+.about p {
+  max-width: 750px;
+  margin: auto;
+  line-height: 2;
+  color: #6d6272;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 17px;
+  overflow: hidden;
+  box-shadow: 0 7px 25px #8b6a8015;
+  transition: .3s;
+  border: 1px solid #f2e6ee;
+}
+
+.card:hover { transform: translateY(-8px); }
+
+.card img {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+}
+
+.card-content { padding: 23px; }
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  margin-bottom: 10px;
+  color: #a96f8d;
+}
+
+.card p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #766b79;
+}
+
+.gallery {
+  background: #fbf7fc;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: .3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+}
+
+.contact {
+  background: linear-gradient(135deg,#f9e7ef,#eee8fc);
+  text-align: center;
+}
+
+.contact-box {
+  max-width: 650px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px #0000000c;
+}
+
+.contact-box p {
+  margin: 17px 0;
+  color: #67586b;
+}
+
+footer {
+  background: #302638;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+  font-size: 13px;
+  line-height: 2;
+}
+
+footer span { color: #e8b5cb; }
+
+@media(max-width:700px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  nav a {
+    margin: 0 7px;
+    font-size: 11px;
+  }
+  .hero {
+    min-height: 520px;
+    padding: 65px 7%;
+    background-position: center;
+  }
+  section { padding: 60px 6%; }
+  .section-title h2 { font-size: 31px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Modern Digital Studio</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+  <div class="hero-content">
+    <small>WELCOME TO MODERN DIGITAL STUDIO</small>
+    <h1>Make Every Moment Beautiful.</h1>
+    <p>
+      Creative Designs, Personalized Gifts and
+      Beautiful Memories – Everything Made Special
+      Just For You.
+    </p>
+    <a href="#services" class="btn">Explore Our Services</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+  <div class="section-title">
+    <h2>About Our Studio</h2>
+    <p>Creativity Meets Perfection</p>
+  </div>
+  <p>
+    Welcome to Modern Digital Studio!
+    We turn your special moments into beautiful memories.
+    From stunning poster designs and professional video editing
+    to customized songs, wedding invitations and personalized
+    photo fridge magnets, we make every creation unique.
+    Your imagination is our inspiration.
+  </p>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+  <div class="section-title">
+    <h2>Our Creative Services</h2>
+    <p>Beautiful Creations For Every Special Occasion</p>
+  </div>
+
+  <div class="services-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=700" alt="Creative poster design">
+      <div class="card-content">
+        <h3>Poster Designing</h3>
+        <p>Creative, attractive and premium digital posters for every occasion.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=700" alt="Video editing">
+      <div class="card-content">
+        <h3>Video Editing</h3>
+        <p>Beautiful birthday videos, celebration videos and memorable edits.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=700" alt="Music and customized songs">
+      <div class="card-content">
+        <h3>Customized Songs</h3>
+        <p>Personalized songs for birthdays, anniversaries and special moments.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=700" alt="Birthday poster">
+      <div class="card-content">
+        <h3>Birthday Posters</h3>
+        <p>Special birthday posters designed with your favorite photographs.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Wedding invitation">
+      <div class="card-content">
+        <h3>Wedding Invitations</h3>
+        <p>Elegant and customized digital wedding cards and invitations.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=700" alt="Personalized gifts">
+      <div class="card-content">
+        <h3>Customized Gifts</h3>
+        <p>Unique personalized gifts to make your loved ones feel special.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=700" alt="Photo fridge magnets">
+      <div class="card-content">
+        <h3>Photo Fridge Magnets</h3>
+        <p>Turn your favorite photos into memorable personalized magnets.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1513883049090-d0b7439799bf?w=700" alt="Special occasion gifts">
+      <div class="card-content">
+        <h3>Special Occasion Gifts</h3>
+        <p>Beautiful creative surprises for anniversaries and celebrations.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+  <div class="section-title">
+    <h2>Our Creative Gallery</h2>
+    <p>Every Design Tells A Beautiful Story</p>
+  </div>
+
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=700" alt="Creative artwork">
+    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Wedding design inspiration">
+    <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=700" alt="Gift inspiration">
+    <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=700" alt="Celebration inspiration">
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+  <div class="section-title">
+    <h2>Let's Create Something Beautiful!</h2>
+    <p>Have an idea? We would love to create it for you.</p>
+  </div>
+
+  <div class="contact-box">
+    <h3>Modern Digital Studio</h3>
+
+    <p>📞 Contact: 123456789</p>
+
+    <p>✉ Email: hello@moderndigitalstudio.in</p>
+
+    <a class="btn" href="https://wa.me/123456789">
+      Chat on WhatsApp
+    </a>
+
+    <br>
+
+    <a class="btn" href="mailto:hello@moderndigitalstudio.in">
+      Send Email
+    </a>
+  </div>
+</section>
+
+<footer>
+  <h3>Modern Digital Studio</h3>
+  <p>Creating Happiness Through Creativity.</p>
+  <p>© 2026 Modern Digital Studio. All Rights Reserved.</p>
+  <span>Designed With Creativity & Love</span>
+</footer>
+
+</body>
+</html>
